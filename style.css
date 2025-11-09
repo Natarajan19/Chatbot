@@ -1,0 +1,966 @@
+/* --- Root Variables for Theming (Your new definitions) --- */
+:root {
+    --bg-color: #1a1a2e; /* Dark background */
+    --text-color: #e0e0e0;
+    --chatbot-container-bg: rgba(0, 0, 0, 0.2);
+    --chatbot-container-shadow: 0 0 50px rgba(0, 255, 255, 0.2); /* Outer neon glow */
+
+    --glass-bg: rgba(4, 15, 34, 0.5); /* Dark translucent background */
+    --glass-border-width: 1px; /* Separated for easier use */
+    --glass-border-color: rgba(0, 255, 255, 0.2); /* Light neon border */
+    --sidebar-bg: rgba(0, 0, 0, 0.3);
+
+    --neon-cyan: #00ffff;
+    --neon-purple: #4c00ff;
+    --neon-pink: #ff00ff;
+
+    --sidebar-item-hover-bg: rgba(0, 255, 255, 0.1);
+    --sidebar-item-active-bg: #00ffff;
+    --sidebar-item-active-color: #1a1a2e;
+    --sidebar-item-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+    --sidebar-item-active-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+
+    --circle-icon-bg-hover: #00ffff;
+    --circle-icon-color-hover: #1a1a2e;
+
+    --title-shadow: 0 0 5px #00ffff;
+
+    --scrollbar-thumb: #00ffff;
+    --scrollbar-track: #1a1a2e;
+
+    --ai-bubble-bg: #00ffff; /* Neon background for AI */
+    --ai-bubble-color: #1a1a2e;
+    --user-bubble-bg: #3b3b5e; /* User background (darker) */
+    --user-bubble-color: #fff;
+    --bubble-shadow: 0 0 5px rgba(0, 255, 255, 0.5); /* Subtle glow for bubbles */
+
+    --progress-bar-bg: rgba(255, 255, 255, 0.1);
+    --progress-bar-fill-gradient: linear-gradient(to right, var(--neon-purple), var(--neon-cyan));
+
+    --btn-hint-bg: var(--neon-purple);
+    --btn-hint-color: #fff;
+    --btn-next-submit-bg: var(--neon-cyan);
+    --btn-next-submit-color: var(--sidebar-item-active-color);
+    --btn-hover-shadow: 0 5px 15px rgba(0, 255, 255, 0.4);
+
+    --chart-placeholder-bg: rgba(255, 255, 255, 0.05);
+    --bar-chart-gradient: linear-gradient(to bottom, var(--neon-purple), var(--neon-cyan));
+    --bar-chart-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+
+    --gauge-border: 3px solid var(--neon-cyan);
+    --gauge-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+
+    --floating-notification-bg: var(--neon-pink);
+    --floating-notification-color: white;
+
+    /* New variables from previous comprehensive CSS, adapted to your naming */
+    --panel-close-button-bg: var(--neon-purple); /* For close buttons on panels */
+    --panel-close-button-color: #fff; /* For close buttons on panels */
+    --panel-search-button-bg: var(--neon-cyan);
+    --panel-search-button-color: var(--sidebar-item-active-color);
+}
+
+/* --- LIGHT THEME OVERRIDES --- */
+body.light-theme {
+    --bg-color: #f4f7f6;
+    --text-color: #333333;
+    --chatbot-container-bg: rgba(255, 255, 255, 0.6);
+    --chatbot-container-shadow: 0 0 50px rgba(0, 150, 136, 0.2);
+
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border-width: 1px;
+    --glass-border-color: rgba(0, 150, 136, 0.2);
+    --sidebar-bg: rgba(240, 240, 240, 0.8);
+
+    --neon-cyan: #00796b; /* Dark teal for light theme accent */
+    --neon-purple: #004d40; /* Even darker teal */
+    --neon-pink: #d81b60; /* A contrasting pink */
+
+    --sidebar-item-hover-bg: rgba(0, 150, 136, 0.1);
+    --sidebar-item-active-bg: #00796b;
+    --sidebar-item-active-color: #ffffff;
+    --sidebar-item-shadow: 0 0 5px rgba(0, 150, 136, 0.5);
+    --sidebar-item-active-shadow: 0 0 10px rgba(0, 150, 136, 0.8);
+
+    --circle-icon-bg-hover: #00796b;
+    --circle-icon-color-hover: #ffffff;
+
+    --title-shadow: none; /* No shadow in light theme */
+
+    --scrollbar-thumb: #00796b;
+    --scrollbar-track: #f0f0f0;
+
+    --ai-bubble-bg: #e0f2f1;
+    --ai-bubble-color: #333333;
+    --user-bubble-bg: #bbdefb;
+    --user-bubble-color: #333333;
+    --bubble-shadow: 0 0 5px rgba(0, 150, 136, 0.2);
+
+    --progress-bar-bg: rgba(0, 0, 0, 0.1);
+    --progress-bar-fill-gradient: linear-gradient(to right, var(--neon-purple), var(--neon-cyan));
+
+    --btn-hint-bg: var(--neon-purple);
+    --btn-hint-color: #fff;
+    --btn-next-submit-bg: var(--neon-cyan);
+    --btn-next-submit-color: #fff; /* Ensure text visible */
+    --btn-hover-shadow: 0 5px 15px rgba(0, 150, 136, 0.4);
+
+    --chart-placeholder-bg: rgba(0, 0, 0, 0.05);
+    --bar-chart-gradient: linear-gradient(to bottom, var(--neon-purple), var(--neon-cyan));
+    --bar-chart-shadow: 0 0 5px rgba(0, 150, 136, 0.2);
+
+    --gauge-border: 3px solid var(--neon-cyan);
+    --gauge-shadow: 0 0 10px rgba(0, 150, 136, 0.4);
+
+    --floating-notification-bg: var(--neon-pink);
+    --floating-notification-color: white;
+
+    --panel-close-button-bg: var(--neon-purple);
+    --panel-close-button-color: #fff;
+    --panel-search-button-bg: var(--neon-cyan);
+    --panel-search-button-color: #fff;
+}
+
+
+/* --- Base Styles & Dark Theme (using variables) --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px; /* Adjust based on your overall layout */
+    overflow: hidden; /* Prevent body scroll when panels are open */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.chatbot-container {
+    display: flex;
+    width: 95vw; /* Adjusted to your original 95vw */
+    height: 90vh; /* Adjusted to your original 90vh */
+    max-width: 1400px; /* Max dimensions from previous */
+    max-height: 800px; /* Max dimensions from previous */
+    background: var(--chatbot-container-bg);
+    border-radius: 15px; /* Adjust if different from glass effect */
+    box-shadow: var(--chatbot-container-shadow);
+    position: relative; /* For absolute positioning of panels */
+    overflow: hidden; /* Important for containing sliding panels within */
+}
+
+/* Glassmorphism Effect */
+.glass-effect {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: var(--glass-border-width) solid var(--glass-border-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Subtle shadow for inner elements */
+}
+
+/* Sidebar Styling (Navigation) */
+.sidebar {
+    width: 70px; /* Fixed width for the icon-only sidebar */
+    background: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+    position: relative; /* Essential for absolute positioning of company-search-panel */
+    z-index: 1002; /* Higher than company search panel when closed */
+    transition: background-color 0.3s ease;
+}
+
+.sidebar-item {
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    color: var(--text-color); /* General text color for sidebar items */
+    font-size: 0.8em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    z-index: 1003; /* Ensures text is clickable over panel */
+}
+
+.sidebar-item i {
+    font-size: 1.5em;
+    color: var(--neon-cyan);
+    transition: color 0.3s ease;
+}
+
+.sidebar-item:hover {
+    background: var(--sidebar-item-hover-bg);
+    box-shadow: var(--sidebar-item-shadow); /* Applied on hover */
+    color: var(--neon-cyan); /* Color on hover */
+}
+.sidebar-item:hover i {
+    color: var(--neon-cyan);
+}
+
+
+.sidebar-item.active {
+    background: var(--sidebar-item-active-bg);
+    color: var(--sidebar-item-active-color);
+    box-shadow: var(--sidebar-item-active-shadow);
+    border-left: 3px solid var(--neon-cyan); /* Adding a left border for active state */
+}
+
+.sidebar-item.active i {
+    color: var(--sidebar-item-active-color); /* Icon color when active */
+}
+
+.circle-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 255, 255, 0.1); /* Your provided base color */
+    border: 1px solid var(--neon-cyan);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    color: var(--neon-cyan);
+    font-size: 1.2em;
+    position: relative;
+    z-index: 1003; /* Ensures icons are clickable over panel */
+}
+
+.circle-icon:hover {
+    background: var(--circle-icon-bg-hover);
+    color: var(--circle-icon-color-hover);
+    transform: scale(1.1);
+    box-shadow: var(--sidebar-item-shadow); /* Use a more general shadow variable */
+}
+
+/* Main Panel (Chat/Quiz) */
+.main-panel {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    position: relative; /* For absolute positioning of settings panel */
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    justify-content: space-between;
+    border-bottom: var(--glass-border-width) solid var(--glass-border-color); /* Subtle separator */
+    padding-bottom: 15px;
+}
+
+.avatar-icon {
+    font-size: 1.5em; /* Original size */
+    color: var(--neon-cyan);
+    margin-right: 10px;
+    width: 40px;
+    height: 40px;
+    background-color: var(--sidebar-item-active-bg); /* Use neon-cyan as base */
+    color: var(--sidebar-item-active-color); /* Dark text */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title {
+    font-size: 1.5em; /* Original size */
+    font-weight: 700;
+    color: #fff;
+    text-shadow: var(--title-shadow);
+    flex-grow: 1;
+}
+
+#current-datetime {
+    font-size: 14px;
+    color: var(--neon-cyan);
+    margin-left: auto; /* Push it to the right */
+    margin-right: 15px; /* Spacing from icon button */
+    padding: 5px 10px;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.1);
+    white-space: nowrap; /* Prevent wrapping */
+    transition: all 0.3s ease;
+}
+
+/* Theme toggle icon button - positioned in header now */
+.icon-button {
+    background: none;
+    border: none;
+    color: var(--neon-cyan);
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 5px;
+    transition: color 0.3s, transform 0.2s;
+    /* margin-left: 10px; Removed as datetime handles spacing */
+}
+.icon-button:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* Chat Window */
+.chat-window {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    /* Custom scrollbar to match dark theme */
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    scrollbar-width: thin;
+}
+.chat-window::-webkit-scrollbar {
+    width: 8px;
+}
+.chat-window::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+    border-radius: 10px;
+}
+.chat-window::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 10px;
+    border: 2px solid var(--scrollbar-track);
+}
+
+
+.chat-bubble {
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    max-width: 80%;
+    position: relative;
+    box-shadow: var(--bubble-shadow);
+    font-size: 0.95em; /* Adjusted for better readability */
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.ai-bubble {
+    background-color: var(--ai-bubble-bg);
+    color: var(--ai-bubble-color);
+    align-self: flex-start;
+    border-top-left-radius: 0; /* Corner cut */
+}
+
+.user-bubble {
+    background-color: var(--user-bubble-bg);
+    color: var(--user-bubble-color);
+    margin-left: auto;
+    border-top-right-radius: 0; /* Corner cut */
+}
+
+/* Chatbot name in bubble */
+.chatbot-bubble-name {
+    font-weight: bold;
+    margin-right: 5px;
+    color: var(--neon-purple); /* Using neon-purple for the name */
+}
+
+
+/* Progress Bar */
+.progress-bar-area {
+    margin-bottom: 20px;
+}
+.progress-text {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: var(--neon-cyan);
+    text-align: right;
+}
+.progress-bar-bg {
+    height: 8px;
+    background-color: var(--progress-bar-bg);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.progress-bar-fill {
+    height: 100%;
+    background: var(--progress-bar-fill-gradient);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping for options */
+    justify-content: center; /* Center buttons */
+    gap: 10px;
+    margin-top: 10px;
+}
+.btn {
+    flex: 1 1 auto; /* Allow buttons to grow and shrink */
+    padding: 12px 20px; /* Adjusted padding */
+    border: none;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    text-transform: uppercase;
+    font-size: 14px;
+    min-width: 120px;
+}
+
+.btn-hint {
+    background-color: var(--btn-hint-bg);
+    color: var(--btn-hint-color);
+}
+.btn-next, .btn-submit {
+    background-color: var(--btn-next-submit-bg);
+    color: var(--btn-next-submit-color);
+}
+.btn-option { /* Specific style for dynamically generated options */
+    flex: 1 1 calc(50% - 10px); /* Two buttons per row, with gap */
+    max-width: calc(50% - 10px);
+    background-color: var(--neon-purple); /* Different color for options */
+    color: #fff;
+    border: 1px solid var(--neon-purple); /* Subtle border */
+}
+
+.btn:hover:not(:disabled), .btn-option:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: var(--btn-hover-shadow);
+}
+.btn:disabled, .btn-option:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+    background-color: rgba(76, 0, 255, 0.2); /* Faded background for disabled options */
+    color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* Input field for text answers */
+.answer-input-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+#user-answer {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid var(--neon-cyan);
+    background-color: rgba(0, 255, 255, 0.05);
+    color: var(--text-color);
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.2);
+    transition: box-shadow 0.3s;
+}
+#user-answer:focus {
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+
+/* Stats Panel */
+.stats-panel {
+    width: 300px;
+    min-width: 300px; /* Ensure it stays fixed width */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative; /* For settings panel */
+    z-index: 99; /* Lower than sidebar icons, higher than main-panel */
+}
+.stats-header {
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+    color: var(--neon-purple); /* Header color from previous */
+    text-shadow: 0 0 5px var(--neon-purple);
+}
+
+.chart-container {
+    margin-bottom: 30px;
+    background: var(--chart-placeholder-bg); /* Match background */
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: inset 0 0 5px rgba(0, 255, 255, 0.1); /* Subtle inner shadow */
+}
+.chart-title {
+    font-size: 14px;
+    color: var(--neon-cyan);
+    margin-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.chart-placeholder {
+    height: 100px;
+    background-color: transparent; /* Changed to transparent, container has bg */
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 5px;
+    position: relative;
+}
+.bar-chart-bar {
+    width: 15px;
+    background: var(--bar-chart-gradient);
+    border-radius: 3px;
+    height: var(--bar-height, 50%);
+    transition: height 0.5s ease-out;
+    box-shadow: var(--bar-chart-shadow);
+}
+.chart-placeholder:hover .bar-chart-bar {
+    height: var(--bar-height-hover, 70%); /* Dynamic hover height */
+}
+
+
+.accuracy-gauge {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--neon-cyan);
+    text-align: center;
+    border: var(--gauge-border);
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    line-height: 94px; /* Vertically center text */
+    margin: 0 auto;
+    box-shadow: var(--gauge-shadow);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* NEW: Streak Tracker Styling */
+.streak-tracker-container {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: var(--chart-placeholder-bg); /* Consistent background */
+    border: 1px solid var(--glass-border-color); /* Subtle border */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+    transition: all 0.3s ease;
+}
+.streak-tracker-container span {
+    font-size: 14px;
+    color: var(--neon-cyan);
+    display: block;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.streak-tracker {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--neon-purple); /* Use purple for the number */
+    text-shadow: 0 0 8px rgba(76, 0, 255, 0.8);
+    transition: all 0.3s ease;
+}
+
+
+/* NEW: Settings Panel Styling */
+.settings-panel {
+    position: absolute;
+    top: 0;
+    right: -100%; /* Start off-screen */
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: var(--glass-border-width) solid var(--glass-border-color);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: right 0.4s ease-in-out;
+    z-index: 1001; /* Ensure it's above everything else in stats panel */
+}
+
+.settings-panel.active {
+    right: 0; /* Slide into view */
+}
+
+.settings-panel h2 {
+    color: var(--neon-cyan);
+    margin-bottom: 10px;
+    text-align: center;
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.setting-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.setting-item label {
+    font-size: 14px;
+    color: var(--neon-cyan);
+    font-weight: bold;
+}
+
+#chatbot-name-input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid var(--neon-cyan);
+    background-color: rgba(0, 255, 255, 0.05);
+    color: var(--text-color);
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.2);
+    transition: box-shadow 0.3s;
+}
+#chatbot-name-input:focus {
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.small-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 20px;
+    align-self: flex-end;
+    background-color: var(--neon-purple);
+    color: #fff;
+    box-shadow: 0 0 5px rgba(76, 0, 255, 0.5);
+    transition: background-color 0.3s, box-shadow 0.3s;
+    border: none; /* Ensure no default border */
+}
+.small-btn:hover {
+    background-color: var(--neon-cyan);
+    box-shadow: 0 0 px rgba(0, 255, 255, 0.5);
+}
+
+#theme-toggle-settings {
+    width: 100%; /* Take full width */
+    background-color: var(--neon-cyan);
+    color: var(--sidebar-item-active-color);
+    margin-top: 10px;
+    align-self: center; /* Center if it's the only item */
+}
+#theme-toggle-settings:hover {
+    background-color: var(--neon-purple);
+    color: #fff;
+}
+
+
+#close-settings {
+    margin-top: auto;
+    align-self: center;
+    background-color: var(--panel-close-button-bg); /* Use specific close button variable */
+    color: var(--panel-close-button-color);
+}
+#close-settings:hover {
+    background-color: var(--neon-cyan);
+    color: var(--sidebar-item-active-color);
+}
+
+
+/* --- Previous Scores List Styling --- */
+.previous-scores-list {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: var(--glass-border-width) solid var(--glass-border-color);
+    border-radius: 8px;
+    padding: 15px;
+    background: var(--chart-placeholder-bg);
+
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    scrollbar-width: thin;
+}
+
+.previous-scores-list::-webkit-scrollbar {
+    width: 8px;
+}
+.previous-scores-list::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+    border-radius: 10px;
+}
+.previous-scores-list::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 10px;
+    border: 2px solid var(--scrollbar-track);
+}
+
+
+.score-item {
+    background: var(--glass-bg);
+    backdrop-filter: blur(5px);
+    border: var(--glass-border-width) solid rgba(0, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.score-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+.score-item p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.score-item .score-category {
+    font-weight: bold;
+    color: var(--neon-cyan);
+    font-size: 16px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.score-item .score-date {
+    font-size: 12px;
+    color: #999;
+    text-align: right;
+}
+
+.score-item .score-value {
+    font-weight: bold;
+    color: var(--neon-purple);
+}
+
+.no-scores-message {
+    text-align: center;
+    color: #aaa;
+    font-style: italic;
+    padding: 20px;
+}
+
+
+/* --- Company Search Panel Styling (Left Sidebar) --- */
+.company-search-panel {
+    position: absolute;
+    top: 0;
+    left: 0; /* Start at the left edge of its positioning parent (likely .chatbot-container or .main-panel) */
+    transform: translateX(-100%); /* Hides it completely off-screen to the left based on its own width */
+    width: 550px; /* Adjust as needed */
+    height: 100%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-right: var(--glass-border-width) solid var(--glass-border-color);
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.4);
+    z-index: 1001; /* Ensure it's above other main content, same as settings-panel */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: transform 0.4s ease-in-out; /* Match settings-panel transition duration */
+}
+
+.company-search-panel.active {
+    transform: translateX(0); /* Slide fully into view, aligned with the left edge of its parent */
+}
+
+.company-search-panel h2 {
+    color: var(--neon-cyan);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    text-align: center;
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.search-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid var(--neon-purple);
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: var(--text-color);
+    font-size: 0.9em;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: var(--neon-cyan);
+}
+
+
+/* Update the existing .company-details-output */
+.company-details-output {
+    flex-grow: 1;
+    background: rgba(0, 0, 0, 0.2);
+    border: var(--glass-border-width) solid var(--glass-border-color);
+    border-radius: 10px;
+    padding: 20px; /* Slightly more padding for breathing room */
+    color: var(--text-color);
+    overflow-y: auto;
+    
+    /* --- CRITICAL CHANGES FOR CENTERING --- */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center content */
+    align-items: center;     /* Horizontally center content */
+    text-align: center;      /* Center text within its line/block */
+    /* --- END CRITICAL CHANGES --- */
+
+    font-family: 'Poppins', sans-serif; /* Modern, clean font (ensure imported in HTML) */
+    line-height: 1.6; /* Improved readability */
+}
+
+/* Styles for paragraphs within the output */
+.company-details-output p {
+    margin: 8px 0; /* Slightly more vertical spacing */
+    font-size: 1em; /* Slightly larger font for details */
+    color: var(--text-color-secondary); /* A slightly softer color for details */
+    max-width: 90%; /* Prevent lines from getting too long in wider panels */
+}
+
+/* Styles for the strong (company name) tag */
+.company-details-output strong {
+    color: var(--neon-purple); /* Keep strong neon color */
+    font-weight: 700; /* Bolder weight for impact */
+    font-size: 1.6em; /* Significantly larger for the main name */
+    display: block;
+    margin-bottom: 15px; /* More space below the name */
+    text-transform: uppercase; /* Make company names uppercase for prominence */
+    letter-spacing: 1px; /* Slight letter spacing */
+}
+
+/* Styles for the "View Careers" link */
+.company-details-output a {
+    color: var(--neon-cyan);
+    text-decoration: none;
+    margin-top: 20px; /* More space above the button */
+    display: inline-block;
+    padding: 10px 25px; /* Larger button */
+    border: 2px solid var(--neon-cyan); /* Thicker border */
+    border-radius: 25px; /* More rounded corners */
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.company-details-output a:hover {
+    background-color: var(--neon-cyan);
+    color: var(--sidebar-item-active-color); /* Assuming this is a dark/contrasting color */
+    border-color: var(--neon-cyan); /* Keep border consistent on hover */
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.6); /* Add a subtle glow */
+}
+
+/* Placeholder text (for when no company is searched) */
+.company-details-output .placeholder-text {
+    color: #999;
+    font-style: italic;
+    width: 100%;
+    text-align: center;
+    /* Removed margin-top: auto; margin-bottom: auto; as flex container handles centering */
+    font-size: 1.1em; /* Slightly larger for placeholder */
+    padding: 20px; /* Ensure good spacing for placeholder too */
+}
+
+.close-panel-button {
+    margin-top: auto;
+    background-color: var(--panel-close-button-bg);
+    color: var(--panel-close-button-color);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.close-panel-button:hover {
+    background-color: var(--neon-cyan);
+    color: var(--sidebar-item-active-color);
+}
+
+/* Ensure sidebar items don't shift when panel is open */
+.sidebar .circle-icon, .sidebar .sidebar-item {
+    position: relative;
+    z-index: 1003; /* Higher z-index than the panel */
+}
+
+/* Specific z-index for the sidebar so it's always on top of panels */
+.sidebar {
+    z-index: 1002;
+}
+
+
+/* Subtle Motion Effects (CSS Only) */
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.avatar-icon, .circle-icon, .search-icon {
+    animation: blink 2s infinite alternate;
+}
+
+/* Floating notification example for charts/scores */
+.floating-notification {
+    position: absolute;
+    top: -15px;
+    right: 5px;
+    background-color: var(--floating-notification-bg);
+    color: var(--floating-notification-color);
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    animation: floatAndFade 3s infinite ease-out;
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes floatAndFade {
+    0% { transform: translateY(0); opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: translateY(-20px); opacity: 0; }
+}
+
+/* Example: Add a notification to the gauge */
+.accuracy-gauge::after {
+    content: '+5%'; /* Example notification */
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: var(--floating-notification-bg);
+    color: var(--floating-notification-color);
+    padding: 3px 6px;
+    border-radius: 5px;
+    font-size: 10px;
+    animation: floatAndFade 4s infinite ease-out;
+    opacity: 0;
+}
